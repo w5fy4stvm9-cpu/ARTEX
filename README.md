@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [BaaRai](https://github.com/BaaRai) project's [ARTEX](https://github.com/BaaRai/ARTEX). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original AGPL-3.0 license is kept unchanged.
+
 <div align="center">
 
 <img src="web/public/logo.svg" width="84" alt="ARTEX logo" />
